@@ -71,7 +71,13 @@ gqs-cadastro-pessoas/
      `
   3. Defina as variaveis de ambiente e execute:
      `powershell
-     \="true"
+     $env:USAR_MYSQL="true"
+    $env:DB_HOST="localhost"
+    $env:DB_PORT="3307"
+    $env:DB_USER="root"
+    $env:DB_PASSWORD=Read-Host "Informe a senha do MySQL"
+    $env:DB_NAME="cadastro"
+
      python src/main.py
      `
 
